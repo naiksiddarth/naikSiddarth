@@ -4,11 +4,11 @@
 - 💞️ I’m looking to collaborate on GitHub
 - 📫 How to reach me siddarthnaik2131@gmail.com
 - 😄 Pronouns: He/Him
-<!-- 
-- ⚡ Fun fact: --->
 
-<!---
-naikSiddarth/naikSiddarth is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=naikSiddarth&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=naikSiddarth&theme=tokyonight" height="160"/>
+</p>
 
