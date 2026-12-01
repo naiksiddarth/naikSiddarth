@@ -8,7 +8,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=naikSiddarth&show_icons=true&theme=tokyonight" height="160"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=naikSiddarth&theme=tokyonight" height="160"/>
 </p>
 
